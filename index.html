@@ -12,8 +12,8 @@
 @media (prefers-color-scheme:dark){:root{--bg:#1c1b19;--ink:#f1eee6;--sub:#b5afa3;--line:#3b3833;--card:#262421;--link:#ffb866}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,"Malgun Gothic",sans-serif}
 main{max-width:720px;margin:0 auto;padding:56px 20px 40px}h1{font-size:2rem;margin:0 0 8px}h2{font-size:1.2rem;margin:0 0 6px}
-a{color:var(--link)}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px 0}.card p{margin:0 0 8px}
-header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{width:180px;height:180px;flex:none;border-radius:50%;background:#fde9b8}header p{margin:0}@media (max-width:520px){main{padding-top:32px}header{flex-direction:column;text-align:center;gap:14px}}
+a{color:var(--link)}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px 0}.card p{margin:0 0 6px}.card .sub{font-size:.95rem}p[lang=ko]{word-break:keep-all}
+header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{width:180px;height:180px;flex:none;border-radius:50%;background:#fde9b8}header p{margin:0 0 6px}@media (max-width:520px){main{padding-top:32px}header{flex-direction:column;text-align:center;gap:14px}}
 .sub,footer{color:var(--sub)}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:.92rem}
 </style>
 </head>
@@ -24,23 +24,27 @@ header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{wi
 <div>
 <h1>Sunlit Note</h1>
 <p class="sub">Hello! I run a business in Busan, South Korea, and these are my three blogs. Pick the one that fits you.</p>
+<p class="sub" lang="ko">안녕하세요! 부산에서 사업을 하며 블로그 세 곳을 쓰고 있습니다. 필요한 곳을 골라 보세요.</p>
 </div>
 </header>
 <section class="card">
 <h2><a href="https://korea.sunlitnote.com/">Sunlit Note Korea</a></h2>
 <p>For short visits: airport transfers, mobile data, ticket prices, city tours and day trips from Seoul.</p>
+<p class="sub" lang="ko">한국에 짧게 여행 오는 외국인을 위한 영어 안내: 공항 이동, 유심·이심, 입장료, 시티투어, 서울 근교 당일치기</p>
 </section>
 <section class="card">
 <h2><a href="https://won.sunlitnote.com/">Won Wise Korea</a></h2>
 <p>For people living in Korea: visas, banking, health insurance, pay, housing and Korean culture.</p>
+<p class="sub" lang="ko">한국에 사는 외국인을 위한 영어 안내: 비자, 은행, 건강보험, 급여, 집 구하기, 한국 문화</p>
 </section>
-<section class="card" lang="ko">
-<h2><a href="https://jikgu.sunlitnote.com/">직구냥 만물상</a></h2>
-<p>정보처리기사·산업안전기사 필기와 방송통신대 과목을 직접 풀어 보며 정리한 한국어 공부 기록입니다.</p>
+<section class="card">
+<h2><a href="https://jikgu.sunlitnote.com/" lang="ko">직구냥 만물상</a></h2>
+<p>Study notes in Korean for the IT engineer and industrial safety engineer exams and Korea National Open University courses.</p>
+<p class="sub" lang="ko">정보처리기사·산업안전기사 필기와 방송통신대 과목을 직접 풀어 보며 정리한 한국어 공부 기록입니다.</p>
 </section>
 <footer>
-<p>About: <a href="https://korea.sunlitnote.com/p/about.html">Sunlit Note Korea</a> · <a href="https://won.sunlitnote.com/p/about.html">Won Wise Korea</a> · <a href="https://jikgu.sunlitnote.com/p/about.html">직구냥 만물상</a></p>
-<p><a href="https://korea.sunlitnote.com/p/contact.html">Contact</a> · <a href="https://korea.sunlitnote.com/p/privacy-policy.html">Privacy Policy</a></p>
+<p>About · 소개: <a href="https://korea.sunlitnote.com/p/about.html">Sunlit Note Korea</a> · <a href="https://won.sunlitnote.com/p/about.html">Won Wise Korea</a> · <a href="https://jikgu.sunlitnote.com/p/about.html">직구냥 만물상</a></p>
+<p><a href="https://korea.sunlitnote.com/p/contact.html">Contact · 문의</a> · <a href="https://korea.sunlitnote.com/p/privacy-policy.html">Privacy Policy · 개인정보</a></p>
 </footer>
 </main>
 </body>
