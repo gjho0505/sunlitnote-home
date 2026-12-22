@@ -15,8 +15,8 @@ main{max-width:720px;margin:0 auto;padding:56px 20px 40px}h1{font-size:2rem;marg
 a{color:var(--link)}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px 0}.card p{margin:0 0 6px}.card .sub{font-size:.95rem}p[lang=ko]{word-break:keep-all}
 header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{width:180px;height:180px;flex:none;border-radius:50%;background:#fde9b8}header p{margin:0 0 6px}@media (max-width:520px){main{padding-top:32px}header{flex-direction:column;text-align:center;gap:14px}}
 .sub,footer{color:var(--sub)}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:.92rem}
-.card .pick{font-size:.95rem;margin-top:10px}
-.also ul{list-style:none;margin:0;padding:0}.also li{padding:9px 0;border-top:1px solid var(--line)}.also li:first-child{border-top:0}.also span{display:block;font-size:.93rem}
+.card .pick{font-size:.95rem;margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.pick img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin-bottom:6px}
+.also li{display:flex;gap:14px;align-items:center}.also li img{flex:none;border-radius:50%;border:1px solid var(--line)}.also ul{list-style:none;margin:0;padding:0}.also li{padding:9px 0;border-top:1px solid var(--line)}.also li:first-child{border-top:0}.also span{display:block;font-size:.93rem}
 </style>
 </head>
 <body>
@@ -33,29 +33,38 @@ header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{wi
 <h2><a href="https://korea.sunlitnote.com/">Sunlit Note Korea</a></h2>
 <p lang="ko">며칠 놀러 오는 사람용입니다. 김포공항에서 지하철을 탈지 택시를 탈지, 남산타워와 서울스카이 중 어디가 싼지 요금을 놓고 따져 봅니다.</p>
 <p class="sub">Here for a few days? Subway or taxi from Gimpo, which tower costs less to go up, and what to do on a Monday, when the city tour bus doesn't run.</p>
-<p class="pick"><a href="https://korea.sunlitnote.com/2026/12/gimpo-airport-to-seoul-subway-climate.html">Gimpo Airport to Seoul</a> · <a href="https://korea.sunlitnote.com/2026/12/namsan-seoul-tower-cable-car-and.html">Namsan Tower prices</a></p>
+<div class="pick">
+<a href="https://korea.sunlitnote.com/2026/12/gimpo-airport-to-seoul-subway-climate.html"><img src="img/gimpo.webp" width="640" height="336" loading="lazy" alt="">Gimpo Airport to Seoul</a>
+<a href="https://korea.sunlitnote.com/2026/12/namsan-seoul-tower-cable-car-and.html"><img src="img/namsan.webp" width="640" height="336" loading="lazy" alt="">Namsan Tower prices</a>
+</div>
 </section>
 <section class="card">
 <h2><a href="https://won.sunlitnote.com/">Won Wise Korea</a></h2>
 <p lang="ko">한국에 사는 외국인용입니다. 방 뺄 때 보증금 돌려받기, 외국인 신용카드 심사, 월급을 못 받았을 때 신고할 곳처럼 살다 보면 막히는 일을 다룹니다.</p>
 <p class="sub">Already living here? Getting your deposit back when you move out, what card companies check, and where to go when your pay doesn't arrive.</p>
-<p class="pick"><a href="https://won.sunlitnote.com/2026/12/how-to-get-your-rental-deposit-back-in.html">Rental deposits</a> · <a href="https://won.sunlitnote.com/2026/12/employer-not-paying-you-in-korea-what.html">Unpaid wages</a></p>
+<div class="pick">
+<a href="https://won.sunlitnote.com/2026/12/how-to-get-your-rental-deposit-back-in.html"><img src="img/deposit.webp" width="640" height="336" loading="lazy" alt="">Rental deposits</a>
+<a href="https://won.sunlitnote.com/2026/12/employer-not-paying-you-in-korea-what.html"><img src="img/wages.webp" width="640" height="336" loading="lazy" alt="">Unpaid wages</a>
+</div>
 </section>
 <section class="card">
 <h2><a href="https://jikgu.sunlitnote.com/" lang="ko">직구냥 만물상</a></h2>
 <p lang="ko">정보처리기사·산업안전기사 필기와 방송통신대 문제를 푼 노트입니다. 답만 적지 않고, 숫자를 바꿔 다시 계산한 과정까지 남깁니다.</p>
 <p class="sub">Korean-language notes for two national licence exams and Open University courses, with the working left in.</p>
-<p class="pick" lang="ko"><a href="https://jikgu.sunlitnote.com/2026/12/2027-1-1-18.html">2027년 시험 일정</a> · <a href="https://jikgu.sunlitnote.com/2026/12/cpu-10-fcfssjfhrnsrtrr.html">CPU 스케줄링 계산</a></p>
+<div class="pick" lang="ko">
+<a href="https://jikgu.sunlitnote.com/2026/12/2027-1-1-18.html"><img src="img/exam.webp" width="640" height="336" loading="lazy" alt="">2027년 시험 일정</a>
+<a href="https://jikgu.sunlitnote.com/2026/12/cpu-10-fcfssjfhrnsrtrr.html"><img src="img/cpu.webp" width="640" height="336" loading="lazy" alt="">CPU 스케줄링 계산</a>
+</div>
 </section>
 <section class="card also">
 <h2><span lang="ko" style="display:inline;font-size:inherit">다른 곳에서도 만나요</span> · Also on</h2>
 <ul>
-<li><a href="https://3catpapa.tistory.com/" lang="ko">퓨쳐로그</a><span lang="ko">두 아이 아빠의 AI·에너지·취향 기록</span><span class="sub">Tistory blog, in Korean</span></li>
-<li><a href="https://blog.naver.com/jhkjsur" lang="ko">AI똑똑박사부모되기</a><span lang="ko">AI와 일하며 쓰는 일기</span><span class="sub">Naver blog, in Korean</span></li>
-<li><a href="https://citizenenergynews.com/" lang="ko">시민에너지신문</a><span lang="ko">햇빛소득마을과 시민 에너지 소식</span><span class="sub">Citizen energy news in Korean, Japanese, Chinese and English</span></li>
-<li><a href="https://www.threads.com/@busan_gomgom" lang="ko">스레드 부산곰곰</a><span lang="ko">부산 이야기, 돈 정보, AI 비서</span><span class="sub">Threads, mostly in Korean</span></li>
-<li><a href="https://www.instagram.com/busan_gomgom/" lang="ko">인스타그램 부산곰곰</a><span lang="ko">같은 이야기를 카드와 릴스로</span><span class="sub">Instagram, mostly in Korean</span></li>
-<li><a href="https://www.youtube.com/@goodmorningbiblekids" lang="ko">굿모닝 바이블 키즈</a><span lang="ko">쉬운 영어와 한글 자막으로 듣는 성경 이야기</span><span class="sub">YouTube, easy English with Korean subtitles</span></li>
+<li><img src="img/tistory.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://3catpapa.tistory.com/" lang="ko">퓨쳐로그</a><span lang="ko">두 아이 아빠의 AI·에너지·취향 기록</span><span class="sub">Tistory blog, in Korean</span></div></li>
+<li><img src="img/naver.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://blog.naver.com/jhkjsur" lang="ko">AI똑똑박사부모되기</a><span lang="ko">AI와 일하며 쓰는 일기</span><span class="sub">Naver blog, in Korean</span></div></li>
+<li><img src="img/cen.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://citizenenergynews.com/" lang="ko">시민에너지신문</a><span lang="ko">햇빛소득마을과 시민 에너지 소식</span><span class="sub">Citizen energy news in Korean, Japanese, Chinese and English</span></div></li>
+<li><img src="img/threads.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://www.threads.com/@busan_gomgom" lang="ko">스레드 부산곰곰</a><span lang="ko">부산 이야기, 돈 정보, AI 비서</span><span class="sub">Threads, mostly in Korean</span></div></li>
+<li><img src="img/insta.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://www.instagram.com/busan_gomgom/" lang="ko">인스타그램 부산곰곰</a><span lang="ko">같은 이야기를 카드와 릴스로</span><span class="sub">Instagram, mostly in Korean</span></div></li>
+<li><img src="img/youtube.webp" width="64" height="64" loading="lazy" alt=""><div><a href="https://www.youtube.com/@goodmorningbiblekids" lang="ko">굿모닝 바이블 키즈</a><span lang="ko">쉬운 영어 성경 이야기, 찬송가, 자장가</span><span class="sub">YouTube: Bible stories in easy English, hymns and lullabies</span></div></li>
 </ul>
 </section>
 <footer>
