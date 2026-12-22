@@ -82,5 +82,10 @@ header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{wi
 <p><a href="https://korea.sunlitnote.com/p/contact.html">문의 Contact</a> · <a href="https://korea.sunlitnote.com/p/privacy-policy.html">개인정보 Privacy</a> · <a href="https://korea.sunlitnote.com/p/about.html">소개 About</a></p>
 </footer>
 </main>
+<script>
+// 프로필 링크의 꼬리표(utm)를 블로그 링크에도 이어 붙여, 각 블로그 통계에서 어느 채널로 왔는지 보이게 함
+(function(){var q=new URLSearchParams(location.search),u=[];q.forEach(function(v,k){if(k.indexOf("utm_")===0)u.push([k,v])});if(!u.length)return;
+document.querySelectorAll("a[href]").forEach(function(a){if(!/^(jikgu|won|korea)\.sunlitnote\.com$/.test(a.hostname))return;var l=new URL(a.href);u.forEach(function(x){l.searchParams.set(x[0],x[1])});a.href=l.href})})();
+</script>
 </body>
 </html>
