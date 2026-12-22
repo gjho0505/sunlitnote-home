@@ -26,7 +26,7 @@ header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{wi
 .sub,footer{color:var(--sub)}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:.92rem}
 .card .pick{font-size:.95rem;margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.pick img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin-bottom:6px}
 .also ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 14px}.also li{text-align:center;position:relative}.also li a::after{content:"";position:absolute;inset:0}.also li:hover a{text-decoration-thickness:2px}.pic{position:relative;width:96px;margin:0 auto 8px}.pic i{position:absolute;right:-4px;bottom:-2px;width:32px;height:32px;border-radius:50%;border:2px solid var(--card);display:grid;place-items:center}.pic svg{width:16px;height:16px;fill:#fff}.also li img{display:block;width:96px;height:96px;border-radius:50%;border:1px solid var(--line)}.also li a{word-break:keep-all}.also li span,.also li .sub{display:block;font-size:.88rem;line-height:1.45;margin-top:3px;word-break:keep-all}@media (max-width:520px){.also ul{gap:20px 8px}.pic{width:72px}.pic i{width:27px;height:27px}.pic svg{width:13px;height:13px}.also li img{width:72px;height:72px}.also li a{font-size:.9rem;line-height:1.35;display:block}.also li span,.also li .sub{font-size:.78rem}}
-.cast ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}.cast li{text-align:center}.cast li img{display:block;width:100%;height:auto;border-radius:14px;background:#fdf0cf;margin-bottom:8px}.cast li b,.cast li span{display:block;word-break:keep-all}.cast li span{font-size:.9rem;line-height:1.45;margin-top:2px}.cast .note{font-size:.82rem;margin:14px 0 0}
+.cast ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}.cast h2{word-break:keep-all}.cast li{text-align:center}.cast li img{display:block;width:100%;height:auto;border-radius:14px;background:#fdf0cf;margin-bottom:8px}.cast li b,.cast li span{display:block;word-break:keep-all}.cast li span,.cast li .sub{font-size:.9rem;line-height:1.45;margin-top:2px}@media (min-width:640px){.cast ul{grid-template-columns:repeat(4,minmax(0,1fr))}.cast li span,.cast li .sub{font-size:.85rem}}.cast .note{font-size:.82rem;margin:14px 0 0}
 </style>
 </head>
 <body>
@@ -67,14 +67,18 @@ header{display:flex;gap:24px;align-items:center;margin-bottom:28px}header img{wi
 </div>
 </section>
 <section class="card cast" id="crew">
-<h2><span lang="ko">김차장과 AI 직원들</span> · Meet the crew</h2>
-<p lang="ko">글감을 고르고, 고치고, 올릴지 말지는 김차장이 정합니다. 그림과 기획, 네이버 글의 초안은 AI 직원 셋이 거듭니다.</p>
-<p class="sub">I'm Kim Chajang. I pick the topics, do the editing and decide what goes up. Three AI helpers give me a hand with first drafts.</p>
+<h2><span lang="ko">김차장과 AI 직원들, 그리고 두 아이</span> · Meet the crew</h2>
+<p lang="ko">글감을 고르고, 고치고, 올릴지 말지는 김차장이 정합니다. AI 직원들은 그림과 기획, 글의 초안을 거듭니다. 두 아이는 김차장이 일찍 퇴근하고 싶은 까닭입니다.</p>
+<p class="sub">I'm Kim Chajang. I pick the topics, do the editing and decide what goes up. The AI helpers give me a hand with first drafts, and my two kids are why I want to leave work on time.</p>
 <ul>
 <li><img src="img/cast-kim.webp" width="720" height="720" loading="lazy" alt="Cartoon of Kim Chajang in a blue shirt, hugging a stack of binders, with a name tag on the chest"><b lang="ko">김차장</b><span lang="ko">명함은 여러 장, 집에서는 두 아이 아빠</span><span class="sub">Kim Chajang, the human in charge</span></li>
+<li><img src="img/cast-ttokttoki.webp" width="720" height="720" loading="lazy" alt="Cartoon of a white egg-shaped robot with smiling blue eyes and a yellow antenna, waving"><b lang="ko">똑똑이</b><span lang="ko">첫 비서. 똑똑한데 눈치가 조금 없습니다</span><span class="sub">Ttokttoki, the first assistant: clever, not great at reading the room</span></li>
+<li><img src="img/cast-haetsari.webp" width="720" height="720" loading="lazy" alt="Cartoon of a small smiling sun with rosy cheeks"><b lang="ko">햇살이</b><span lang="ko">태양광 담당. 날씨 따라 기분이 바뀝니다</span><span class="sub">Haetsari, on solar duty, whose mood follows the weather</span></li>
 <li><img src="img/cast-geurigi.webp" width="720" height="720" loading="lazy" alt="Cartoon of a round coral robot in a beret holding paintbrushes, with a name tag"><b lang="ko">그리기 대리</b><span lang="ko">그림 담당. 뭐든 그림으로 풀려고 합니다</span><span class="sub">Geurigi, who turns everything into a picture</span></li>
 <li><img src="img/cast-seugi.webp" width="720" height="720" loading="lazy" alt="Cartoon of a navy robot with an orange flag and tie, raising a finger, with a name tag"><b lang="ko">세우기 과장</b><span lang="ko">기획 담당. 계획부터 세우고 안건을 자꾸 올립니다</span><span class="sub">Seugi, who plans first and keeps adding agenda items</span></li>
 <li><img src="img/cast-nagari.webp" width="720" height="720" loading="lazy" alt="Cartoon of a small green phone-shaped robot with a plaster, winking, with a name tag"><b lang="ko">나가리 사원</b><span lang="ko">네이버 담당 막내. 휴대폰으로만 일하고, 하려던 일이 자주 엎어집니다</span><span class="sub">Nagari, the youngest, whose plans often fall through</span></li>
+<li><img src="img/cast-first.webp" width="720" height="720" loading="lazy" alt="Cartoon of a laughing toddler with black hair in a blue T-shirt"><b lang="ko">첫째</b><span lang="ko">질문이 많은 꼬마. 김차장의 가장 어려운 고객</span><span class="sub">The older one, full of questions and the hardest client</span></li>
+<li><img src="img/cast-second.webp" width="720" height="720" loading="lazy" alt="Cartoon of a laughing baby in a cream shirt"><b lang="ko">둘째</b><span lang="ko">아기. 웃음과 울음으로 결재합니다</span><span class="sub">The baby, who approves with a laugh and rejects with a cry</span></li>
 </ul>
 <p class="sub note"><span lang="ko">그림은 AI로 만든 이미지입니다.</span> The pictures are AI-generated.</p>
 </section>
